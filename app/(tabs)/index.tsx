@@ -31,7 +31,7 @@ type FormErrors = {
 
 // ---------- Dados iniciais ----------
 const SEED_CONTACTS: Contact[] = [
-  { id: '1', name: 'Fulano de Tal', phone: '(24) 99811-2233', email: 'fulano.de.tal@email.com' },
+  { id: '1', name: 'Fulano de Tals', phone: '(24) 99811-2233', email: 'fulano.de.tal@email.com' },
   { id: '2', name: 'Ciclano da Silva', phone: '(24) 98822-4455', email: 'ciclano.da.silva@email.com' },
   { id: '3', name: 'Beltrano da Costa', phone: '(24) 99733-6677', email: 'beltrano.da.costa@email.com' },
   { id: '4', name: 'Mick Jagger', phone: '(24) 98744-8899', email: 'mick.jagger@email.com' },
